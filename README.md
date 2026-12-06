@@ -29,10 +29,17 @@
 
 ### Tech Stack
 
-<p align="left">
-  <img
-    src="https://skillicons.dev/icons?i=html,css,js,ts,python,swift,react,nextjs,vite,tailwind,threejs,electron,nodejs,express,fastapi,supabase,postgres,redis,cloudflare,workers,vercel,aws,docker,githubactions,sentry,git,github,figma&perline=10&theme=dark"
-    alt="Tech stack icons: HTML, CSS, JavaScript, TypeScript, Python, Swift, React, Next.js, Vite, Tailwind CSS, Three.js, Electron, Node.js, Express, FastAPI, Supabase, PostgreSQL, Redis, Cloudflare, Cloudflare Workers, Vercel, AWS, Docker, GitHub Actions, Sentry, Git, GitHub, Figma"
-    width="100%"
-  />
-</p>
+**Languages**<br/>
+<img src="https://skillicons.dev/icons?i=html,css,js,ts,python,swift&theme=dark" alt="HTML, CSS, JavaScript, TypeScript, Python, Swift" height="40"/>
+
+**Frontend**<br/>
+<img src="https://skillicons.dev/icons?i=react,nextjs,vite,tailwind,threejs,electron&theme=dark" alt="React, Next.js, Vite, Tailwind CSS, Three.js, Electron" height="40"/>
+
+**Backend & Data**<br/>
+<img src="https://skillicons.dev/icons?i=nodejs,express,fastapi,supabase,postgres,redis&theme=dark" alt="Node.js, Express, FastAPI, Supabase, PostgreSQL, Redis" height="40"/>
+
+**Cloud & DevOps**<br/>
+<img src="https://skillicons.dev/icons?i=cloudflare,workers,vercel,aws,docker,githubactions,sentry&theme=dark" alt="Cloudflare, Workers, Vercel, AWS, Docker, GitHub Actions, Sentry" height="40"/>
+
+**Tools**<br/>
+<img src="https://skillicons.dev/icons?i=git,github,figma&theme=dark" alt="Git, GitHub, Figma" height="40"/>
