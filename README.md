@@ -30,16 +30,16 @@
 ### Tech Stack
 
 **Languages**<br/>
-<img src="https://skillicons.dev/icons?i=html,css,js,ts,python,swift&theme=dark" alt="HTML, CSS, JavaScript, TypeScript, Python, Swift" height="40"/>
+<img src="https://skillicons.dev/icons?i=html,css,sass,js,ts,python,swift,java,go,ocaml,bash,md&theme=dark" alt="HTML, CSS, Sass, JavaScript, TypeScript, Python, Swift, Java, Go, OCaml, Bash, Markdown" height="56"/>
 
 **Frontend**<br/>
-<img src="https://skillicons.dev/icons?i=react,nextjs,vite,tailwind,threejs,electron&theme=dark" alt="React, Next.js, Vite, Tailwind CSS, Three.js, Electron" height="40"/>
+<img src="https://skillicons.dev/icons?i=react,nextjs,vue,vite,tailwind,threejs,electron&theme=dark" alt="React, Next.js, Vue, Vite, Tailwind CSS, Three.js, Electron" height="56"/>
 
 **Backend & Data**<br/>
-<img src="https://skillicons.dev/icons?i=nodejs,express,fastapi,supabase,postgres,redis&theme=dark" alt="Node.js, Express, FastAPI, Supabase, PostgreSQL, Redis" height="40"/>
+<img src="https://skillicons.dev/icons?i=nodejs,express,fastapi,supabase,postgres,mongodb,redis,sqlite&theme=dark" alt="Node.js, Express, FastAPI, Supabase, PostgreSQL, MongoDB, Redis, SQLite" height="56"/>
 
 **Cloud & DevOps**<br/>
-<img src="https://skillicons.dev/icons?i=cloudflare,workers,vercel,aws,docker,githubactions,sentry&theme=dark" alt="Cloudflare, Workers, Vercel, AWS, Docker, GitHub Actions, Sentry" height="40"/>
+<img src="https://skillicons.dev/icons?i=cloudflare,workers,vercel,aws,docker,githubactions,sentry,linux&theme=dark" alt="Cloudflare, Workers, Vercel, AWS, Docker, GitHub Actions, Sentry, Linux" height="56"/>
 
 **Tools**<br/>
-<img src="https://skillicons.dev/icons?i=git,github,figma&theme=dark" alt="Git, GitHub, Figma" height="40"/>
+<img src="https://skillicons.dev/icons?i=git,github,vscode,idea,pycharm,npm,pnpm,vitest,figma,notion&theme=dark" alt="Git, GitHub, VS Code, IntelliJ IDEA, PyCharm, npm, pnpm, Vitest, Figma, Notion" height="56"/>
