@@ -43,3 +43,14 @@
 
 **Tools**<br/>
 <img src="https://skillicons.dev/icons?i=git,github,vscode,idea,pycharm,npm,pnpm,vitest,figma,notion&theme=dark" alt="Git, GitHub, VS Code, IntelliJ IDEA, PyCharm, npm, pnpm, Vitest, Figma, Notion" height="56"/>
+
+---
+
+### Open Source
+
+Merged upstream:
+
+- [WeblateOrg/weblate](https://github.com/WeblateOrg/weblate/pull/23018) · tolerate stale review state after browser Back
+- [graphql-hive/console](https://github.com/graphql-hive/console/pull/8969) · error feedback when laboratory queries fail
+- [openlayers/openlayers](https://github.com/openlayers/openlayers/pull/17748) · screen-space rotation for declutter bounding boxes
+- [VueTorrent/VueTorrent](https://github.com/VueTorrent/VueTorrent/pull/3031) · open add-torrent dialog when launchQueue fires before auth
