@@ -30,25 +30,35 @@
 ### Tech Stack
 
 **Languages**<br/>
-<img src="https://skillicons.dev/icons?i=ts,js,python,swift,html,css,bash&theme=dark" alt="TypeScript, JavaScript, Python, Swift, HTML, CSS, Bash" height="56"/>
+<img src="https://skillicons.dev/icons?i=html,css,sass,js,ts,python,swift,java,go,ocaml,bash,md&theme=dark" alt="HTML, CSS, Sass, JavaScript, TypeScript, Python, Swift, Java, Go, OCaml, Bash, Markdown" height="56"/>
 
 **Frontend**<br/>
-<img src="https://skillicons.dev/icons?i=react,nextjs,vue,tailwind,threejs&theme=dark" alt="React, Next.js, Vue, Tailwind CSS, Three.js" height="56"/>
+<img src="https://skillicons.dev/icons?i=react,nextjs,vue,vite,tailwind,threejs,electron&theme=dark" alt="React, Next.js, Vue, Vite, Tailwind CSS, Three.js, Electron" height="56"/>
 
 **Backend & Data**<br/>
-<img src="https://skillicons.dev/icons?i=nodejs,fastapi,supabase,postgres,sqlite&theme=dark" alt="Node.js, FastAPI, Supabase, PostgreSQL, SQLite" height="56"/>
+<img src="https://skillicons.dev/icons?i=nodejs,express,fastapi,supabase,postgres,mongodb,redis,sqlite&theme=dark" alt="Node.js, Express, FastAPI, Supabase, PostgreSQL, MongoDB, Redis, SQLite" height="56"/>
 
-**Cloud & Tools**<br/>
-<img src="https://skillicons.dev/icons?i=cloudflare,vercel,aws,docker,githubactions,figma&theme=dark" alt="Cloudflare, Vercel, AWS, Docker, GitHub Actions, Figma" height="56"/>
+**Cloud & DevOps**<br/>
+<img src="https://skillicons.dev/icons?i=cloudflare,workers,vercel,aws,docker,githubactions,sentry,linux&theme=dark" alt="Cloudflare, Workers, Vercel, AWS, Docker, GitHub Actions, Sentry, Linux" height="56"/>
 
-**AI-native workflow**<br/>
-Ship daily with Claude Code + Codex · build agents, skills and MCP tooling, e.g. [find-research-labs](https://github.com/jo1-yo/find-research-labs)
+**Tools**<br/>
+<img src="https://skillicons.dev/icons?i=git,github,vscode,idea,pycharm,npm,pnpm,vitest,figma,notion&theme=dark" alt="Git, GitHub, VS Code, IntelliJ IDEA, PyCharm, npm, pnpm, Vitest, Figma, Notion" height="56"/>
+
+**AI Tools**<br/>
+<img src="assets/ai/tools.svg" alt="Claude Code, Codex, Gemini, Grok" height="56"/>
+
+Built with them: [find-research-labs](https://github.com/jo1-yo/find-research-labs) · [janes-first-intern-copilot](https://github.com/jo1-yo/janes-first-intern-copilot) · [jane-skill](https://github.com/jo1-yo/jane-skill) · [AI Daily](https://ai-daily.janezhang555l.workers.dev)
 
 ---
 
 ### Open Source
 
 Merged upstream:
+
+<a href="https://github.com/WeblateOrg/weblate/pull/23018"><img src="assets/oss/weblate.svg" alt="WeblateOrg/weblate" title="WeblateOrg/weblate · tolerate stale review state after browser Back" height="56"/></a>&nbsp;
+<a href="https://github.com/graphql-hive/console/pull/8969"><img src="assets/oss/graphql-hive.svg" alt="graphql-hive/console" title="graphql-hive/console · error feedback when laboratory queries fail" height="56"/></a>&nbsp;
+<a href="https://github.com/openlayers/openlayers/pull/17748"><img src="assets/oss/openlayers.svg" alt="openlayers/openlayers" title="openlayers/openlayers · screen-space rotation for declutter bounding boxes" height="56"/></a>&nbsp;
+<a href="https://github.com/VueTorrent/VueTorrent/pull/3031"><img src="assets/oss/vuetorrent.svg" alt="VueTorrent/VueTorrent" title="VueTorrent/VueTorrent · open add-torrent dialog when launchQueue fires before auth" height="56"/></a>
 
 - [WeblateOrg/weblate](https://github.com/WeblateOrg/weblate/pull/23018) · tolerate stale review state after browser Back
 - [graphql-hive/console](https://github.com/graphql-hive/console/pull/8969) · error feedback when laboratory queries fail
