@@ -45,7 +45,7 @@
 <img src="https://skillicons.dev/icons?i=git,github,vscode,idea,pycharm,npm,pnpm,vitest,figma,notion&theme=dark" alt="Git, GitHub, VS Code, IntelliJ IDEA, PyCharm, npm, pnpm, Vitest, Figma, Notion" height="56"/>
 
 **AI Tools**<br/>
-<img src="assets/ai/tools.svg" alt="Claude Code, Codex, Gemini, Grok, ChatGPT, Kimi, MiniMax, CodeBuddy, MCP, ElevenLabs" height="56"/>
+<img src="assets/ai/tools-10.svg" alt="Claude Code, Codex, Gemini, Grok, ChatGPT, Kimi, MiniMax, CodeBuddy, MCP, ElevenLabs" height="56"/>
 
 Built with them: [find-research-labs](https://github.com/jo1-yo/find-research-labs) · [janes-first-intern-copilot](https://github.com/jo1-yo/janes-first-intern-copilot) · [jane-skill](https://github.com/jo1-yo/jane-skill) · [AI Daily](https://ai-daily.janezhang555l.workers.dev)
 
