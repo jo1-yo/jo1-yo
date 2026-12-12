@@ -55,7 +55,7 @@
 </p>
 
 <p align="center">
-  Built with them: <a href="https://github.com/jo1-yo/find-research-labs">find-research-labs</a> · <a href="https://github.com/jo1-yo/janes-first-intern-copilot">janes-first-intern-copilot</a> · <a href="https://github.com/jo1-yo/jane-skill">jane-skill</a> · <a href="https://ai-daily.janezhang555l.workers.dev">AI Daily</a>
+  Built with them: <a href="https://github.com/jo1-yo/find-research-labs">find-research-labs</a> · <a href="https://github.com/jo1-yo/janes-first-intern-copilot">janes-first-intern-copilot</a> · <a href="https://github.com/jo1-yo/jane-skill">jane-skill</a> · <a href="https://github.com/jo1-yo/ai-daily">AI Daily</a>
 </p>
 
 ---
