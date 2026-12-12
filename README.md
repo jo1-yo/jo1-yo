@@ -8,7 +8,7 @@
   Founder | Builder | Professional rabbit-hole explorer
 </p>
 
-### GitHub Stats
+<h3 align="center">GitHub Stats</h3>
 
 <p align="center">
   <img
@@ -27,31 +27,23 @@
 
 ---
 
-### Tech Stack
+<h3 align="center">Tech Stack</h3>
 
-**Languages**<br/>
-<img src="https://skillicons.dev/icons?i=html,css,sass,js,ts,python,swift,java,go,ocaml,bash,md&theme=dark" alt="HTML, CSS, Sass, JavaScript, TypeScript, Python, Swift, Java, Go, OCaml, Bash, Markdown" height="56"/>
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=python,ts,js,swift,go,java,html,css,react,nextjs,vue,vite,tailwind,threejs,electron,nodejs,fastapi,supabase,postgres,mongodb,redis,cloudflare,vercel,aws,docker,githubactions,linux,git,github,vscode,figma,notion&theme=dark&perline=8" alt="Python, TypeScript, JavaScript, Swift, Go, Java, HTML, CSS, React, Next.js, Vue, Vite, Tailwind, Three.js, Electron, Node.js, FastAPI, Supabase, PostgreSQL, MongoDB, Redis, Cloudflare, Vercel, AWS, Docker, GitHub Actions, Linux, Git, GitHub, VS Code, Figma, Notion" width="600"/>
+</p>
 
-**Frontend**<br/>
-<img src="https://skillicons.dev/icons?i=react,nextjs,vue,vite,tailwind,threejs,electron&theme=dark" alt="React, Next.js, Vue, Vite, Tailwind CSS, Three.js, Electron" height="56"/>
+<p align="center">
+  <img src="assets/ai/tools-7.svg" alt="Claude Code, Codex, Gemini, Grok, ChatGPT, Kimi, MiniMax" width="530"/>
+</p>
 
-**Backend & Data**<br/>
-<img src="https://skillicons.dev/icons?i=nodejs,express,fastapi,supabase,postgres,mongodb,redis,sqlite&theme=dark" alt="Node.js, Express, FastAPI, Supabase, PostgreSQL, MongoDB, Redis, SQLite" height="56"/>
-
-**Cloud & DevOps**<br/>
-<img src="https://skillicons.dev/icons?i=cloudflare,workers,vercel,aws,docker,githubactions,sentry,linux&theme=dark" alt="Cloudflare, Workers, Vercel, AWS, Docker, GitHub Actions, Sentry, Linux" height="56"/>
-
-**Tools**<br/>
-<img src="https://skillicons.dev/icons?i=git,github,vscode,idea,pycharm,npm,pnpm,vitest,figma,notion&theme=dark" alt="Git, GitHub, VS Code, IntelliJ IDEA, PyCharm, npm, pnpm, Vitest, Figma, Notion" height="56"/>
-
-**AI Tools**<br/>
-<img src="assets/ai/tools-7.svg" alt="Claude Code, Codex, Gemini, Grok, ChatGPT, Kimi, MiniMax" height="56"/>
-
-Built with them: [find-research-labs](https://github.com/jo1-yo/find-research-labs) · [janes-first-intern-copilot](https://github.com/jo1-yo/janes-first-intern-copilot) · [jane-skill](https://github.com/jo1-yo/jane-skill) · [AI Daily](https://ai-daily.janezhang555l.workers.dev)
+<p align="center">
+  Built with them: <a href="https://github.com/jo1-yo/find-research-labs">find-research-labs</a> · <a href="https://github.com/jo1-yo/janes-first-intern-copilot">janes-first-intern-copilot</a> · <a href="https://github.com/jo1-yo/jane-skill">jane-skill</a> · <a href="https://ai-daily.janezhang555l.workers.dev">AI Daily</a>
+</p>
 
 ---
 
-### Open Source
+<h3 align="center">Open Source</h3>
 
 Merged upstream:
 
