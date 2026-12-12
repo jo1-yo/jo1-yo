@@ -51,7 +51,7 @@
 
 <p align="center">
   <b>AI Tools</b><br/>
-  <img src="assets/ai/tools-8.svg" alt="Claude Code, Codex, Gemini, Grok, ChatGPT, Kimi, MiniMax, Qwen" height="56"/>
+  <img src="assets/ai/tools-6.svg" alt="Claude Code, Codex, Gemini, Grok, ChatGPT, MiniMax" height="56"/>
 </p>
 
 <p align="center">
