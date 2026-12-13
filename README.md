@@ -31,27 +31,42 @@
 
 <p align="center">
   <b>Languages</b><br/>
-  <img src="assets/stack/languages-soft.svg" alt="TypeScript, JavaScript, Python, Swift, Go, Java, HTML, CSS" height="56"/>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/stack/languages-dark.svg"/>
+    <img src="assets/stack/languages-light.svg" alt="TypeScript, JavaScript, Python, Swift, Go, Java, HTML, CSS" height="56"/>
+  </picture>
 </p>
 
 <p align="center">
   <b>Frontend</b><br/>
-  <img src="assets/stack/frontend-soft.svg" alt="React, Next.js, Vue, Vite, Tailwind CSS, Sass, Three.js, Electron" height="56"/>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/stack/frontend-dark.svg"/>
+    <img src="assets/stack/frontend-light.svg" alt="React, Next.js, Vue, Vite, Tailwind CSS, Sass, Three.js, Electron" height="56"/>
+  </picture>
 </p>
 
 <p align="center">
   <b>Backend &amp; Data</b><br/>
-  <img src="assets/stack/backend-soft.svg" alt="Node.js, Express, FastAPI, Supabase, PostgreSQL, MongoDB, Redis, SQLite" height="56"/>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/stack/backend-dark.svg"/>
+    <img src="assets/stack/backend-light.svg" alt="Node.js, Express, FastAPI, Supabase, PostgreSQL, MongoDB, Redis, SQLite" height="56"/>
+  </picture>
 </p>
 
 <p align="center">
   <b>Cloud &amp; DevOps</b><br/>
-  <img src="assets/stack/cloud-soft.svg" alt="Cloudflare, Vercel, AWS, Docker, GitHub Actions, Linux, Git, GitHub" height="56"/>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/stack/cloud-dark.svg"/>
+    <img src="assets/stack/cloud-light.svg" alt="Cloudflare, Vercel, AWS, Docker, GitHub Actions, Linux, Git, GitHub" height="56"/>
+  </picture>
 </p>
 
 <p align="center">
   <b>AI Tools</b><br/>
-  <img src="assets/ai/tools-7b.svg" alt="Claude Code, Codex, Gemini, Grok, ChatGPT, MiniMax, DeepSeek" height="56"/>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/ai/tools-dark.svg"/>
+    <img src="assets/ai/tools-light.svg" alt="Claude Code, Codex, Gemini, Grok, ChatGPT, MiniMax, DeepSeek" height="56"/>
+  </picture>
 </p>
 
 <p align="center">
