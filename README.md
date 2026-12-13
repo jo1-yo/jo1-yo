@@ -31,27 +31,27 @@
 
 <p align="center">
   <b>Languages</b><br/>
-  <img src="assets/stack/languages.svg" alt="TypeScript, JavaScript, Python, Swift, Go, Java, HTML, CSS" height="56"/>
+  <img src="assets/stack/languages-soft.svg" alt="TypeScript, JavaScript, Python, Swift, Go, Java, HTML, CSS" height="56"/>
 </p>
 
 <p align="center">
   <b>Frontend</b><br/>
-  <img src="assets/stack/frontend.svg" alt="React, Next.js, Vue, Vite, Tailwind CSS, Sass, Three.js, Electron" height="56"/>
+  <img src="assets/stack/frontend-soft.svg" alt="React, Next.js, Vue, Vite, Tailwind CSS, Sass, Three.js, Electron" height="56"/>
 </p>
 
 <p align="center">
   <b>Backend &amp; Data</b><br/>
-  <img src="assets/stack/backend.svg" alt="Node.js, Express, FastAPI, Supabase, PostgreSQL, MongoDB, Redis, SQLite" height="56"/>
+  <img src="assets/stack/backend-soft.svg" alt="Node.js, Express, FastAPI, Supabase, PostgreSQL, MongoDB, Redis, SQLite" height="56"/>
 </p>
 
 <p align="center">
   <b>Cloud &amp; DevOps</b><br/>
-  <img src="assets/stack/cloud.svg" alt="Cloudflare, Vercel, AWS, Docker, GitHub Actions, Linux, Git, GitHub" height="56"/>
+  <img src="assets/stack/cloud-soft.svg" alt="Cloudflare, Vercel, AWS, Docker, GitHub Actions, Linux, Git, GitHub" height="56"/>
 </p>
 
 <p align="center">
   <b>AI Tools</b><br/>
-  <img src="assets/ai/tools-6.svg" alt="Claude Code, Codex, Gemini, Grok, ChatGPT, MiniMax" height="56"/>
+  <img src="assets/ai/tools-7b.svg" alt="Claude Code, Codex, Gemini, Grok, ChatGPT, MiniMax, DeepSeek" height="56"/>
 </p>
 
 <p align="center">
