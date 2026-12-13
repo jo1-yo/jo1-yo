@@ -1,88 +1,68 @@
-<p align="center">
-  <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="72" alt="Waving hand"/>
-</p>
-
-<h1 align="center">Hey, I'm Jane Zhang 👩🏻‍💻</h1>
+<h1 align="center">Jane Zhang</h1>
 
 <p align="center">
-  Founder | Builder | Professional rabbit-hole explorer
+  Founder · Builder · Professional rabbit-hole explorer
 </p>
 
-<h3 align="center">GitHub Stats</h3>
+<br/>
 
 <p align="center">
   <img
     src="https://raw.githubusercontent.com/jo1-yo/profile-3d-contrib/main/profile-3d-contrib/profile-rainbow-light.svg?v=024914c#gh-light-mode-only"
     alt="3D Contribution Graph"
     width="95%"
-    style="max-width: 1000px;"
   />
   <img
     src="https://raw.githubusercontent.com/jo1-yo/profile-3d-contrib/main/profile-3d-contrib/profile-rainbow-dark.svg?v=024914c#gh-dark-mode-only"
     alt="3D Contribution Graph"
     width="95%"
-    style="max-width: 1000px;"
   />
 </p>
 
----
+<br/>
 
-<h3 align="center">Tech Stack</h3>
+<h3 align="center">Stack</h3>
 
 <p align="center">
-  <b>Languages</b><br/>
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/stack/languages-dark.svg"/>
-    <img src="assets/stack/languages-light.svg" alt="TypeScript, JavaScript, Python, Swift, Go, Java, HTML, CSS" height="56"/>
-  </picture>
+  <sub><b>LANGUAGES</b></sub><br/>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/stack/languages-dark.svg"/><img src="assets/stack/languages-light.svg" alt="TypeScript, JavaScript, Python, Swift, Go, Java, HTML, CSS" height="56"/></picture>
 </p>
 
 <p align="center">
-  <b>Frontend</b><br/>
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/stack/frontend-dark.svg"/>
-    <img src="assets/stack/frontend-light.svg" alt="React, Next.js, Vue, Vite, Tailwind CSS, Sass, Three.js, Electron" height="56"/>
-  </picture>
+  <sub><b>FRONTEND</b></sub><br/>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/stack/frontend-dark.svg"/><img src="assets/stack/frontend-light.svg" alt="React, Next.js, Vue, Vite, Tailwind CSS, Sass, Three.js, Electron" height="56"/></picture>
 </p>
 
 <p align="center">
-  <b>Backend &amp; Data</b><br/>
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/stack/backend-dark.svg"/>
-    <img src="assets/stack/backend-light.svg" alt="Node.js, Express, FastAPI, Supabase, PostgreSQL, MongoDB, Redis, SQLite" height="56"/>
-  </picture>
+  <sub><b>BACKEND</b></sub><br/>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/stack/backend-dark.svg"/><img src="assets/stack/backend-light.svg" alt="Node.js, Express, FastAPI, Supabase, PostgreSQL, MongoDB, Redis, SQLite" height="56"/></picture>
 </p>
 
 <p align="center">
-  <b>Cloud &amp; DevOps</b><br/>
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/stack/cloud-dark.svg"/>
-    <img src="assets/stack/cloud-light.svg" alt="Cloudflare, Vercel, AWS, Docker, GitHub Actions, Linux, Git, GitHub" height="56"/>
-  </picture>
+  <sub><b>CLOUD</b></sub><br/>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/stack/cloud-dark.svg"/><img src="assets/stack/cloud-light.svg" alt="Cloudflare, Vercel, AWS, Docker, GitHub Actions, Linux, Git, GitHub" height="56"/></picture>
 </p>
 
 <p align="center">
-  <b>AI Tools</b><br/>
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/ai/tools-dark.svg"/>
-    <img src="assets/ai/tools-light.svg" alt="Claude Code, Codex, Gemini, Grok, ChatGPT, MiniMax, DeepSeek" height="56"/>
-  </picture>
+  <sub><b>AI</b></sub><br/>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/ai/tools-dark.svg"/><img src="assets/ai/tools-light.svg" alt="Claude Code, Codex, Gemini, Grok, ChatGPT, MiniMax, DeepSeek" height="56"/></picture>
 </p>
 
 <p align="center">
-  Built with them: <a href="https://github.com/jo1-yo/find-research-labs">find-research-labs</a> · <a href="https://github.com/jo1-yo/janes-first-intern-copilot">janes-first-intern-copilot</a> · <a href="https://github.com/jo1-yo/jane-skill">jane-skill</a> · <a href="https://github.com/jo1-yo/ai-daily">AI Daily</a>
+  <sub>Built with them</sub><br/>
+  <a href="https://github.com/jo1-yo/find-research-labs">find-research-labs</a> · <a href="https://github.com/jo1-yo/janes-first-intern-copilot">janes-first-intern-copilot</a> · <a href="https://github.com/jo1-yo/jane-skill">jane-skill</a> · <a href="https://github.com/jo1-yo/ai-daily">AI Daily</a>
 </p>
 
----
+<br/>
 
 <h3 align="center">Open Source</h3>
 
 <p align="center">
-  <b>Merged upstream</b><br/>
-  <a href="https://github.com/WeblateOrg/weblate/pull/23018"><img src="assets/oss/weblate.svg" alt="WeblateOrg/weblate" title="WeblateOrg/weblate · tolerate stale review state after browser Back" height="56"/></a>&nbsp;
-  <a href="https://github.com/graphql-hive/console/pull/8969"><img src="assets/oss/graphql-hive.svg" alt="graphql-hive/console" title="graphql-hive/console · error feedback when laboratory queries fail" height="56"/></a>&nbsp;
-  <a href="https://github.com/openlayers/openlayers/pull/17748"><img src="assets/oss/openlayers.svg" alt="openlayers/openlayers" title="openlayers/openlayers · screen-space rotation for declutter bounding boxes" height="56"/></a>&nbsp;
-  <a href="https://github.com/VueTorrent/VueTorrent/pull/3031"><img src="assets/oss/vuetorrent.svg" alt="VueTorrent/VueTorrent" title="VueTorrent/VueTorrent · open add-torrent dialog when launchQueue fires before auth" height="56"/></a>
+  <sub><b>MERGED UPSTREAM</b></sub><br/>
+  <a href="https://github.com/WeblateOrg/weblate/pull/23018"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/oss/weblate-dark.svg"/><img src="assets/oss/weblate-light.svg" alt="WeblateOrg/weblate" title="WeblateOrg/weblate · tolerate stale review state after browser Back" height="56"/></picture></a>&nbsp;
+  <a href="https://github.com/graphql-hive/console/pull/8969"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/oss/graphql-hive-dark.svg"/><img src="assets/oss/graphql-hive-light.svg" alt="graphql-hive/console" title="graphql-hive/console · error feedback when laboratory queries fail" height="56"/></picture></a>&nbsp;
+  <a href="https://github.com/openlayers/openlayers/pull/17748"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/oss/openlayers-dark.svg"/><img src="assets/oss/openlayers-light.svg" alt="openlayers/openlayers" title="openlayers/openlayers · screen-space rotation for declutter bounding boxes" height="56"/></picture></a>&nbsp;
+  <a href="https://github.com/VueTorrent/VueTorrent/pull/3031"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/oss/vuetorrent-dark.svg"/><img src="assets/oss/vuetorrent-light.svg" alt="VueTorrent/VueTorrent" title="VueTorrent/VueTorrent · open add-torrent dialog when launchQueue fires before auth" height="56"/></picture></a>
 </p>
 
 <p align="center">
